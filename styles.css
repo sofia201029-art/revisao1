@@ -1,0 +1,78 @@
+/* Importando uma fonte moderna similar à da imagem */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap');
+
+body {
+    background-color: #f4f7f9; /* Cinza muito claro do fundo da imagem */
+    font-family: 'Montserrat', sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+}
+
+h1 {
+    color: #004a94; /* Azul escuro institucional (SESI/SENAI) */
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+#texto {
+    color: #4a4a4a; /* Cinza escuro para leitura confortável */
+    font-size: 1.1rem;
+    margin-bottom: 25px;
+}
+
+#botao {
+    background-color: #6d42c3; /* Roxo vibrante do botão 'Matricule-se já' */
+    color: white;
+    border: none;
+    padding: 15px 35px;
+    font-size: 1rem;
+    font-weight: bold;
+    border-radius: 50px; /* Botão arredondado como no banner */
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.2s ease;
+    box-shadow: 0 4px 15px rgba(109, 66, 195, 0.3);
+}
+
+#botao:hover {
+    background-color: #5835a0; /* Roxo um pouco mais escuro no hover */
+    transform: translateY(-2px);
+}
+
+#botao:active {
+    transform: translateY(0);
+}
+.container {
+    text-align: center;
+    background: white;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05); /* Sombra leve para profundidade */
+}
+
+input[type="text"] {
+    display: block;
+    width: 100%;
+    max-width: 300px;
+    margin: 0 auto 20px auto;
+    padding: 12px 20px;
+    border: 2px solid #e0e0e0; /* Cinza claro das bordas do site */
+    border-radius: 25px; /* Seguindo o padrão arredondado do 'Search' */
+    font-size: 1rem;
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+
+/* Efeito de foco inspirado no azul da marca */
+input[type="text"]:focus {
+    border-color: #004a94; 
+    box-shadow: 0 0 8px rgba(0, 74, 148, 0.2);
+}
+
+/* Estilização do Placeholder */
+input[type="text"]::placeholder {
+    color: #a0a0a0;
+}
